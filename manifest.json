@@ -1,12 +1,12 @@
 {
   "web": {
-    "version": "2026.12.05.1259",
-    "url": "https://github.com/luzferlux77/trenfever/releases/download/v2026-12-05-1259/trenfever-web-2026.12.05.1259.zip",
-    "sha256": "35b98565d40663dde37c9a9dba7c88a9e343acbb99b3400c6340d20f78859f20",
+    "version": "2026.12.06.1256",
+    "url": "https://github.com/luzferlux77/trenfever/releases/download/v2026-12-06-1256/trenfever-web-2026.12.06.1256.zip",
+    "sha256": "7bed73a190094efebafef6f66396dc92f35a41ed2c549abdce0e1d1e0303d893",
     "minNative": 5,
-    "note": "Horarios del 05/12/2026",
-    "data": "645fe2a6548d62d2",
-    "built": "2026-12-05T11:59:11.685Z"
+    "note": "Horarios del 06/12/2026",
+    "data": "f56b2ba18209519a",
+    "built": "2026-12-06T11:56:12.477Z"
   },
   "apk": {
     "code": 6,
